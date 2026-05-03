@@ -14,3 +14,11 @@ Output
 ```
 
 _© 2022 XYZ, Inc._
+
+# Simple Interest Calculator
+
+This project calculates simple interest based on:
+
+Principal
+Rate of Interest
+Time Period
