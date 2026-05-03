@@ -22,3 +22,6 @@ This project calculates simple interest based on:
 Principal
 Rate of Interest
 Time Period
+2022 XYZ, Inc.
+2023 XYZ, Inc.
+
